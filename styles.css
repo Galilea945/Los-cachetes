@@ -1,0 +1,34 @@
+/* Estilos para el contenedor con fondo negro */
+.fondo-negro {
+    background-color: black;
+    color: white; /* Opcional: cambia el color del texto a blanco */
+    padding: 20px; /* Opcional: añade un espacio alrededor del contenido */
+}
+
+/* Estilos para el título centrado y de color azul */
+.titulo-centrado {
+    text-align: center;
+    color: blue;
+}
+
+/* Estilos para el texto centrado debajo del título */
+.texto-centrado {
+    text-align: center;
+     font-size: 25px; /* Establece el tamaño del texto a 25 píxeles */
+}
+
+/* Estilos para el contenedor de las imágenes */
+.contenedor-imagenes {
+    display: flex;             /* Usa flexbox para centrar las imágenes */
+    justify-content: center;   /* Centra las imágenes horizontalmente */
+    align-items: center;       /* Centra las imágenes verticalmente (opcional) */
+    margin-top: 20px;          /* Añade un espacio arriba del contenedor */
+}
+
+/* Estilos para las imágenes */
+.imagen-centrada {
+    width: 300px;             /* Ancho de cada imagen (ajusta según necesites) */
+    height: auto;            /* Altura automática para mantener la proporción */
+    margin: 0 10px;           /* Espacio entre las imágenes */
+    display: block;           /* Elimina espacio adicional debajo de la imagen */
+}
